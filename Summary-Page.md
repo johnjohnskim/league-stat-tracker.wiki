@@ -1,4 +1,4 @@
-A [summary page](https://leaguex.johnjohnkim.com/summary) for the current ranked season. This primarily breaks down win percentage, KDA, CS/min and more on a per-champion basis.
+A [summary page](https://leaguex.johnjohnkim.com/summary) for the current ranked season. This primarily breaks down average win percentage, KDA, CS/min and more on a per-champion basis.
 
 ![Champion Summary Page](https://github.com/johnjohnskim/league-stat-tracker/blob/e6057f1d7fc497779df0155fb16960d6e85b2f64/wiki/images/summary1.png)
 
