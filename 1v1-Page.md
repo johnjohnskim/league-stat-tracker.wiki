@@ -1,4 +1,4 @@
-This is a [small tool](https://leaguex.johnjohnkim.com/aram) to randomly generate 1v1 matchups. These are usually viable matchups based on normal top-lane and mid-lane matchups.
+This is a [small tool](https://league.johnjohnkim.com/aram) to randomly generate 1v1 matchups. These are usually viable matchups based on normal top-lane and mid-lane matchups.
 
 The first person to connect to the page is on the left with a blue highlighted square. The second person to connect is on the right with a red highlighted square. You can link to the same page by clicking on the randomly generated ID.
 
